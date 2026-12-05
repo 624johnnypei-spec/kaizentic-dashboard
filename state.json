@@ -152,6 +152,51 @@
     79.2
    ]
   },
+  "economics": {
+   "coding": {
+    "pick": "Claude Opus 5.5",
+    "alt": "Gemini 4 Neon",
+    "passed": 6,
+    "seconds": [
+     23.29,
+     9.43
+    ]
+   },
+   "offline": {
+    "pick": "Qwen 14B",
+    "passed": 5,
+    "total": 6,
+    "cost": [
+     0.4748,
+     0.0
+    ],
+    "seconds": 24.68
+   },
+   "retest": {
+    "checks": [
+     54,
+     23
+    ],
+    "seconds": [
+     5.96,
+     2.95
+    ]
+   },
+   "round_time": {
+    "Claude Opus 5.5": [
+     9.42,
+     9.43
+    ],
+    "Gemini 4 Neon": [
+     19.14,
+     23.29
+    ],
+    "Qwen 14B": [
+     24.4,
+     24.68
+    ]
+   }
+  },
   "cases": [
    {
     "id": "opus_rules",
